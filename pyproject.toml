@@ -24,11 +24,10 @@ classifiers = [
 ]
 dependencies = [
   "foggy_vision_loader>=0.4.0",
+  "airview_loader>=0.1.0",
   "torch",
   "Pillow",
   "matplotlib",
-  "scipy",
-  "opencv-python",
   "tqdm",
   "numpy",
 ]
