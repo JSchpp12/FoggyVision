@@ -23,7 +23,7 @@ classifiers = [
   "Topic :: Scientific/Engineering :: Image Processing",
 ]
 dependencies = [
-  "foggy_vision_loader>=0.4.0",
+  "foggy_vision_loader>=0.4.1",
   "torch",
   "Pillow",
   "matplotlib",
