@@ -12,19 +12,22 @@ Python 3.10+ is required.
 
 ## Install
 
-Install the loader first (it is a sibling checkout, not yet published to an
+Install the loaders first (they are sibling checkouts, not yet published to an
 index), then FoggyVision:
 
 ```powershell
 cd F:\repos\Foggy_Vision_Loader
 python -m pip install -e .
 
+cd F:\repos\AIRViewLoader
+python -m pip install -e .
+
 cd F:\repos\FoggyVision
 python -m pip install -e ".[dev]"
 ```
 
-This installs the ML stack used by the dataset helpers (`torch`, `Pillow`,
-`numpy`, `scipy`, `opencv-python`, `matplotlib`, `tqdm`) plus pytest.
+This installs the dataset helpers' dependencies (`torch`, `Pillow`) plus the
+notebook stack (`numpy`, `matplotlib`, `tqdm`) and pytest.
 Importing the top-level `fogvis` package is lightweight; only
 `fogvis.dataset` imports torch.
 

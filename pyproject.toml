@@ -30,6 +30,7 @@ dependencies = [
   "matplotlib",
   "tqdm",
   "numpy",
+  "pandas"
 ]
 
 [project.optional-dependencies]

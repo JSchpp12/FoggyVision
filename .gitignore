@@ -38,6 +38,8 @@ htmlcov/
 # Local data directories
 data/
 import/
+.fid_tmp/
+.derived/
 media_final*/
 notebooks/db/input/
 notebooks/db/working_db/
